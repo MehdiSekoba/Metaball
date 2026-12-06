@@ -53,7 +53,9 @@ The RuntimeShader rendering path requires API 33 or higher. On API 31 and 32, th
 
 ## Demo
 
-
+<p align="center">
+  <img src="ui.gif" width="720" alt="CutePullToRefresh animation preview" />
+</p>
 
 If your Git hosting platform supports inline video previews, open the linked MP4 to play it. The video is a demonstration asset; it is not required to build or use the library.
 
