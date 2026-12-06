@@ -53,8 +53,6 @@ The RuntimeShader rendering path requires API 33 or higher. On API 31 and 32, th
 
 ## Demo
 
-<video src="https://github.com/user-attachments/assets/ca779d24-2d32-4f05-b86b-0b9b77a84646" controls width="100%">
-</video>
 
 
 If your Git hosting platform supports inline video previews, open the linked MP4 to play it. The video is a demonstration asset; it is not required to build or use the library.
