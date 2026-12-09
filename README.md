@@ -62,7 +62,7 @@ If your Git hosting platform supports inline video previews, open the linked MP4
 
 ## Installation
 
-The library is intended to be consumed from **Maven Central**. The coordinates below are placeholders: replace `YOUR_GROUP_ID` and `1.0.0` with the actual group and published version you choose. The artifact name shown here is `metaball`.
+Metaball 1.0.0 is available on **Maven Central** as `io.github.mehdisekoba:Metaball:1.0.0`. The artifact ID is case-sensitive: use `Metaball` with a capital **M**.
 
 ### 1. Add Maven Central
 
@@ -85,7 +85,7 @@ In the consuming module's `build.gradle.kts`:
 
 ```kotlin
 dependencies {
-    implementation("io.github.mehdisekoba:metaball:1.0.0")
+    implementation("io.github.mehdisekoba:Metaball:1.0.0")
 }
 ```
 
@@ -98,7 +98,7 @@ Add an alias to `gradle/libs.versions.toml`:
 metaball = "1.0.0"
 
 [libraries]
-metaball = { module = "io.github.mehdisekoba:metaball", version.ref = "metaball" }
+metaball = { module = "io.github.mehdisekoba:Metaball", version.ref = "metaball" }
 ```
 
 Then use the catalog alias in your module's `build.gradle.kts`:
@@ -109,7 +109,7 @@ dependencies {
 }
 ```
 
-Replace the placeholder group ID and version with the values used for your Maven Central publication. The sample project itself uses a Gradle Version Catalog in `gradle/libs.versions.toml`; the catalog is a dependency-management mechanism and is separate from the published Maven coordinates.
+The catalog alias `metaball` (used as `libs.metaball`) can stay lowercase: it is a local name, separate from the Maven artifact ID.
 
 ### Local multi-module development
 
